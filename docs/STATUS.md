@@ -1,1 +1,1 @@
-The project has not yet started.
+Project implementation has not yet started. Brand guidance is available in `.agents/skills/brand/SKILL.md`.
